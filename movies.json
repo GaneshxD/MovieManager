@@ -1,3 +1,16 @@
 {
-  "movies": []
+  "movies": [
+    {
+      "id": "97ba",
+      "title": "hey",
+      "genre": "Action",
+      "year": 2004
+    },
+    {
+      "id": "3d35",
+      "title": "hey",
+      "genre": "Hey",
+      "year": 2004
+    }
+  ]
 }
